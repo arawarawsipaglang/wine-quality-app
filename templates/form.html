@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wine Quality Predictor</title>
+</head>
+<body>
+    <h2>Enter Wine Sample Details</h2>
+    <form method="POST">
+      {% for feature in feature_names %}
+        <label>{{ feature }}</label>
+        <input type="number" step="any" name="{{ feature }}" required><br>
+      {% endfor %}
+      <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
